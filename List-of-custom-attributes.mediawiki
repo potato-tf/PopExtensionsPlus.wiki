@@ -12,13 +12,13 @@ The table lists:
 ! Notes
 |-
 | <code>fires milk bolt</code>
-| <code>{duration = x, recharge = y}</code>
+| <code>{duration = float, recharge = float}</code>
 | Secondary attack: fires a bolt that applies milk for %.2f seconds. Regenerates every %.2f seconds.
 | Defaults to 10s duration and 20s regeneration
 |-
 | <code>mod teleporter speed boost</code>
 | float
-| Teleporters grant a speed boost for x seconds
+| Teleporters grant a speed boost for %.2f seconds
 | <u>Not implemented</u>
 |-
 | <code>set turn to ice</code>
@@ -28,17 +28,17 @@ The table lists:
 |-
 | <code>mult teleporter recharge rate</code>
 | float
-| Teleporter recharge rate multiplied by x
+| Teleporter recharge rate multiplied by %.2f
 | <u>Not implemented</u>
 |-
 | <code>melee cleave attack</code>
-| integer
+| int
 | On Swing: Weapon hits multiple targets
 | 
 |-
 | <code>last shot crits</code>
 | float
-| Crit boost on last shot.  Crit boost will stay active for x seconds after holster
+| Crit boost on last shot.  Crit boost will stay active for %.2f seconds after holster
 | Defaults to 0.015 seconds, time of one tick in the engine
 |-
 | <code>wet immunity</code>
@@ -53,22 +53,22 @@ The table lists:
 |-
 | <code>mult swim speed</code>
 | float
-| Swimming speed multiplied by x
+| Swimming speed multiplied by %.2f
 | Defaults to 1.25
 |-
 | <code>teleport instead of die</code>
 | float between 0 and 1
-| x⁒ chance of teleporting to spawn with 1 health instead of dying
+| %d⁒ chance of teleporting to spawn with 1 health instead of dying
 | 
 |-
 | <code>mult dmg vs same class</code>
 | float
-| Damage versus s multiplied by x
-| s is player class
+| Damage versus %s multiplied by %.2f
+| %s is player class
 |-
 | <code>uber on damage taken</code>
 | float between 0 and 1
-| On take damage: x⁒ chance of gaining invicibility for 3 seconds
+| On take damage: %d⁒ chance of gaining invicibility for 3 seconds
 |
 |-
 | <code>build small sentries</code>
@@ -77,13 +77,13 @@ The table lists:
 |
 |-
 | <code>crit when health below</code>
-| integer
-| Player is crit boosted when below x health
+| int
+| Player is crit boosted when below %d health
 |
 |-
 | <code>mvm sentry ammo</code>
 | float
-| Sentry ammo multiplied by x
+| Sentry ammo multiplied by %.2f
 | <u>Not implemented</u>
 |-
 | <code>radius sleeper</code>
@@ -92,8 +92,8 @@ The table lists:
 |
 |-
 | <code>explosive bullets</code>
-| integer
-| Fires explosive rounds that deal x damage
+| int
+| Fires explosive rounds that deal %d damage
 |
 |-
 | <code>old sandman stun</code>
@@ -102,9 +102,9 @@ The table lists:
 |
 |-
 | <code>stun on hit</code>
-| <code>{duration = x, type = y, speedmult = z, stungiants = b}</code>
-| Stuns victim for x seconds on hit
-| Defaults to x=5, y=2, z=0.2, b=true
+| <code>{duration = float, type = int, speedmult = float, stungiants = bool}</code>
+| Stuns victim for %.2f seconds on hit
+| Defaults to duration=5, type=2, speedmult=0.2, stungiants=true
 |-
 | <code>is miniboss</code>
 | <code>1</code>
@@ -113,8 +113,76 @@ The table lists:
 |-
 | <code>replace weapon fire sound</code>
 | string
-| Weapon fire sound replaced with s
+| Weapon fire sound replaced with %s
 |
 |-
-
+| <code>is invisible</code>
+| <code>1</code>
+| Weapon is invisible
+|
+|-
+| <code>cannot upgrade</code>
+| <code>1</code>
+| Weapon cannot be upgraded
+|
+|-
+| <code>always crit</code>
+| <code>1</code>
+| Weapon always crits
+|
+|-
+| <code>dont count damage towards crit rate</code>
+| <code>1</code>
+| Damage doesn't count towards crit rate
+|
+|-
+| <code>no damage falloff</code>
+| <code>1</code>
+| Weapon has no damage fall-off or ramp-up
+|
+|-
+| <code>can headshot</code>
+| <code>1</code>
+| Crits on headshot
+|
+|-
+| <code>cannot headshot</code>
+| <code>1</code>
+| weapon cannot headshot
+|
+|-
+| <code>cannot be headshot</code>
+| <code>1</code>
+| Immune to headshots
+|
+|-
+| <code>projectile lifetime</code>
+| float
+| projectile disappears after %.2f seconds
+|
+|-
+| <code>mult dmg vs tanks</code>
+| float
+| Damage vs tanks multiplied by %.2f
+|
+|-
+| <code>mult dmg vs giants</code>
+| float
+| Damage vs giants multiplied by %.2f
+|
+|-
+| <code>mult dmg vs airborne</code>
+| float
+| damage multiplied by %.2f against airborne targets
+|
+|-
+| <code>set damage type</code>
+| int
+| Damage type set to %d
+|
+|-
+| <code>set damage type custom</code>
+| int
+| Custom damage type set to %d
+|
 |}
