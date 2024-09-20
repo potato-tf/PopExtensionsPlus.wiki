@@ -185,4 +185,129 @@ The table lists:
 | int
 | Custom damage type set to %d
 |
+|-
+| <code>reloads full clip at once</code>
+| <code>1</code>
+| This weapon reloads its entire clip at once.
+|
+|-
+| <code>fire full clip at once</code>
+| <code>1</code>
+| weapon fires full clip at once
+| <u>Not implemented</u>
+|-
+| <code>passive reload</code>
+| <code>1</code>
+| weapon reloads when holstered
+|
+|-
+| <code>mult projectile scale</code>
+| float
+| projectile scale multiplied by %.2f
+|
+|-
+| <code>mult building scale</code>
+| float
+| building scale multiplied by %.2f
+|
+|-
+| <code>mult crit dmg</code>
+| float
+| crit damage multiplied by %.2f
+|
+|-
+| <code>arrow ignite</code>
+| <code>1</code>
+| arrows are always ignited
+|
+|-
+| <code>add cond on hit</code>
+| int or <code>[int, int]</code>
+| applies cond %d to victim on hit
+| If array is used, second input is cond duration. Infinite duration otherwise
+|-
+| <code>remove cond on hit</code>
+| int or <code>[int, int]</code>
+| Remove cond %d on hit
+|
+|-
+| <code>self add cond on hit</code>
+| int or <code>[int, int]</code>
+| applies cond %d to self on hit
+| If array is used, second input is cond duration. Infinite duration otherwise
+|-
+| <code>add cond on kill</code>
+| int or <code>[int, int]</code>
+| applies cond %d to self on kill
+| If array is used, second input is cond duration. Infinite duration otherwise
+|-
+| <code>add cond when active</code>
+| int
+| when active: player receives cond %d
+| Cond is removed when weapon is not active
+|-
+| <code>fire input on hit</code>
+| string
+| fires custom entity input on hit: %s
+|
+|-
+| <code>fire input on kill</code>
+| string
+| fires custom entity input on kill: %s
+|
+|-
+| <code>rocket penetration</code>
+| int
+| rocket penetrates up to %d enemy players
+|
+|-
+| <code>collect currency on kill</code>
+| <code>1</code>
+| bots drop money when killed
+|
+|-
+| <code>noclip projectile</code>
+| <code>1</code>
+| projectiles go through walls and enemies harmlessly
+|
+|-
+| <code>projectile gravity</code>
+| int
+| projectile gravity %d hu/s
+|
+|-
+| <code>immune to cond</code>
+| int or <code>[int, int, ...]</code>
+| wielder is immune to cond %d(, %d, ...)
+| Use array if you wish to be immune to many conds at once. Array length has no limit
+|-
+| <code>mult max health</code>
+| float
+| Player max health is multiplied by %.2f
+|
+|-
+| <code>special item description</code>
+| string
+| (custom description)
+| add custom item description during inspection; wrap text with \n in input
+|-
+| <code>alt-fire disabled</code>
+| <code>1</code>
+| Secondary fire disabled
+| 
+|-
+| <code>custom projectile model</code>
+| string
+| Fires custom projectile model: %s
+| 
+|-
+| <code>dmg bonus while half dead</code>
+| float
+| damage bonus while under 50% health
+| 
+|-
+| <code>dmg penalty while half alive</code>
+| float
+| damage penalty while above 50% health
+| <u>Currently not working</u>
 |}
