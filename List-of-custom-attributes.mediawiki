@@ -1,0 +1,18 @@
+The following table contains all of the custom attributes as written in <code>customattributes.nut</code>.
+
+The table lists:
+* '''Name''': Name of this attribute.
+* '''Input type''': What to type in after <code>"attribute name":</code> in popfile.
+* '''Description''': The text that appears in a hud hint box when weapon is inspected. Variables like x and y are replaced with the value of the attribute.
+
+{| class="standard-table" style="width:100%"
+! Name
+! Input type
+! Description
+! Notes
+|-
+| <code>fires milk bolt</code>
+| table: <code>{duration = x, recharge = y}</code>
+| Secondary attack: fires a bolt that applies milk for x seconds. Regenerates every y seconds.
+| Defaults to 10s duration and 20s regeneration
+|}
