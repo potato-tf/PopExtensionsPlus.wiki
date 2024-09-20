@@ -3,7 +3,7 @@ The following table contains all of the custom attributes as written in <code>cu
 The table lists:
 * '''Name''': Name of this attribute.
 * '''Input type''': What to type in after <code>"attribute name":</code> in popfile.
-* '''Description''': The text that appears in a hud hint box when weapon is inspected. Variables like x and y are replaced with the value of the attribute.
+* '''Description''': The text that appears in a hud hint box when weapon is inspected. C-type format specifiers like %d and %.2f are replaced with the values of the attribute.
 
 {| class="standard-table" style="width:100%"
 ! Name
@@ -12,7 +12,109 @@ The table lists:
 ! Notes
 |-
 | <code>fires milk bolt</code>
-| table: <code>{duration = x, recharge = y}</code>
-| Secondary attack: fires a bolt that applies milk for x seconds. Regenerates every y seconds.
+| <code>{duration = x, recharge = y}</code>
+| Secondary attack: fires a bolt that applies milk for %.2f seconds. Regenerates every %.2f seconds.
 | Defaults to 10s duration and 20s regeneration
+|-
+| <code>mod teleporter speed boost</code>
+| float
+| Teleporters grant a speed boost for x seconds
+| <u>Not implemented</u>
+|-
+| <code>set turn to ice</code>
+| <code>1</code>
+| On Kill: Turn victim to ice.
+|
+|-
+| <code>mult teleporter recharge rate</code>
+| float
+| Teleporter recharge rate multiplied by x
+| <u>Not implemented</u>
+|-
+| <code>melee cleave attack</code>
+| integer
+| On Swing: Weapon hits multiple targets
+| 
+|-
+| <code>last shot crits</code>
+| float
+| Crit boost on last shot.  Crit boost will stay active for x seconds after holster
+| Defaults to 0.015 seconds, time of one tick in the engine
+|-
+| <code>wet immunity</code>
+| <code>1</code>
+| Immune to jar effects
+|
+|-
+| <code>can breathe under water</code>
+| <code>1</code>
+| Player can breathe underwater
+|
+|-
+| <code>mult swim speed</code>
+| float
+| Swimming speed multiplied by x
+| Defaults to 1.25
+|-
+| <code>teleport instead of die</code>
+| float between 0 and 1
+| x⁒ chance of teleporting to spawn with 1 health instead of dying
+| 
+|-
+| <code>mult dmg vs same class</code>
+| float
+| Damage versus s multiplied by x
+| s is player class
+|-
+| <code>uber on damage taken</code>
+| float between 0 and 1
+| On take damage: x⁒ chance of gaining invicibility for 3 seconds
+|
+|-
+| <code>build small sentries</code>
+| <code>1</code>
+| Sentries are 20⁒ smaller. have 33⁒ less health, take 25⁒ less metal to upgrade
+|
+|-
+| <code>crit when health below</code>
+| integer
+| Player is crit boosted when below x health
+|
+|-
+| <code>mvm sentry ammo</code>
+| float
+| Sentry ammo multiplied by x
+| <u>Not implemented</u>
+|-
+| <code>radius sleeper</code>
+| <code>1</code>
+| On full charge headshot: create jarate explosion on victim
+|
+|-
+| <code>explosive bullets</code>
+| integer
+| Fires explosive rounds that deal x damage
+|
+|-
+| <code>old sandman stun</code>
+| <code>1</code>
+| Uses pre-JI stun mechanics
+|
+|-
+| <code>stun on hit</code>
+| <code>{duration = x, type = y, speedmult = z, stungiants = b}</code>
+| Stuns victim for x seconds on hit
+| Defaults to x=5, y=2, z=0.2, b=true
+|-
+| <code>is miniboss</code>
+| <code>1</code>
+| When weapon is active: player becomes giant
+|
+|-
+| <code>replace weapon fire sound</code>
+| string
+| Weapon fire sound replaced with s
+|
+|-
+
 |}
